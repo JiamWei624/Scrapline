@@ -1,0 +1,23 @@
+name: 可复现问题
+description: 报告一个可以按步骤复现的试玩问题
+title: "[缺陷] "
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: 版本、平台与涉及模块
+      description: 写出游戏版本、Windows 或浏览器版本、关卡及模式。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 问题描述与复现方式
+      description: 依序写下操作、实际结果、预期结果和复现频率。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 影响范围与证据
+      description: 如有截图或录屏，请先移除个人信息和凭据。

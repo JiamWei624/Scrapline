@@ -1,0 +1,16 @@
+name: 玩家反馈
+description: 记录试玩体验或优化建议
+title: "[试玩] "
+body:
+  - type: textarea
+    id: experience
+    attributes:
+      label: 实际体验
+      description: 说明在哪个关卡或模式，正在做什么，哪里好理解或卡住了。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 影响与改进建议
+      description: 如有具体复现、操作时间或建议，欢迎一起记录。
