@@ -1,0 +1,10 @@
+{
+  "rights": "Original project art, assisted by built-in image generation with project style reference assets/sprites/v040/cooler.png",
+  "assets": {
+    "magnet.png": "Articulated salvage crane, hydraulic ram and mint horseshoe electromagnet",
+    "salvager.png": "Armored scrap grinder, visible toothed rollers and brass drive wheel",
+    "hauler.png": "Original loader with left-facing clamp and rack, v040/courier.png style reference",
+    "maw.png": "Original iron-eating crawler with broad jaw and furnace turbine, v040/courier.png style reference",
+    "../../environments/v050/foundry.png": "Original warm foundry plate; transport.png used as art direction"
+  }
+}

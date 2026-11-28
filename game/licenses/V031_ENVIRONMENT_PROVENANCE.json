@@ -1,0 +1,8 @@
+{
+  "asset": "repair_factory.png",
+  "source": "Original generated environment asset, built-in image_gen tool; not a gameplay screenshot",
+  "sha256": "fdee7f88f5de336c7523d01e4cbe033a5e84cf32715da15a10304ceb12cd3041",
+  "usage": "Layered factory background; all units/UI/collisions/cells remain runtime Godot nodes",
+  "prompt": "Original 16:9 high-definition cute industrial scrap-factory 2D mechanical cartoon environment. Muted blue-gray/teal steel, warm amber lamps, mint lights. No text, UI, characters, turrets, enemies, wrecks or battle effects. Clear low-contrast central playable rectangle corresponding to x208..1072 y124..604 in1280x720; detailed repair machinery/pipes left, shutter doorway right, overhead catwalk and maintenance edge, no chessboard. Slight elevated side-view, clean painted bevels, not pixel art or military horror. No reference cropping or tracing.",
+  "old_assets_unchanged": true
+}

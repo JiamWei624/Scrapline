@@ -1,0 +1,22 @@
+{
+  "license": "Original Scrapline synthesized sound. No third-party samples.",
+  "seed": 500028,
+  "generator": "tools/scripts/synthesize_foundry_audio.py",
+  "assets": [
+    "hauler_move",
+    "hauler_hit",
+    "maw_move",
+    "maw_hit",
+    "maw_arrival",
+    "maw_fall",
+    "foundry_prepare",
+    "foundry_shield",
+    "foundry_overheat",
+    "foundry_internal",
+    "foundry_danger",
+    "foundry_finale",
+    "foundry_reward",
+    "foundry_score",
+    "foundry_air"
+  ]
+}

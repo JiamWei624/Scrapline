@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="残骸防线，五线路机械塔防。用战场残骸连爆，在十二个工段中守住工厂。">
+  <title>残骸防线 · SCRAPLINE</title>
+  <link rel="icon" href="assets/emblem.webp">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="top" id="top">
+    <div class="wrap nav">
+      <a href="#top" class="brand" aria-label="残骸防线首页">
+        <img src="assets/emblem.webp" width="42" height="42" alt="">
+        <span>残骸防线<small>SCRAPLINE</small></span>
+      </a>
+      <nav aria-label="作品导航">
+        <a href="#video">实机视频</a>
+        <a href="#tactics">玩法</a>
+        <a href="#operations">操作</a>
+      </nav>
+      <a class="button nav-play" href="game/index.html">立即试玩 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="edition">五线路机械塔防 <span>v0.9.0 RC</span></p>
+        <h1>每一块残骸，<br><em>都是下一次反击。</em></h1>
+        <p class="pitch">击倒敌机只是开始。把炸弹留在合适的位置，用火焰点燃它，让连爆和飞散的金属碎片替你守住邻路。</p>
+        <div class="actions">
+          <a href="game/index.html" class="button primary">立即试玩 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/JiamWei624/Scrapline/releases/download/v0.9.0-rc.1/Scrapline_v0.9.0_RC_Windows.zip" class="button secondary">下载 Windows 版</a>
+        </div>
+        <p class="platform">Chromium 浏览器 · Windows x86-64</p>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/cover.webp" width="1280" height="720" fetchpriority="high" alt="残骸防线实机主菜单，磁力机械臂和吞铁巨兽同在工厂内">
+        <figcaption><span class="status-dot" aria-hidden="true"></span>Godot 实机主菜单</figcaption>
+      </figure>
+    </section>
+    <section class="numbers wrap" aria-label="游戏内容">
+      <div><strong>03</strong><span>主题章节</span></div>
+      <div><strong>12</strong><span>主线关卡</span></div>
+      <div><strong>06</strong><span>机械挑战</span></div>
+      <div><strong>工坊</strong><span>布置、保存与重播</span></div>
+    </section>
+    <section class="wrap section" id="video">
+      <div class="section-heading"><h2>实机演示</h2><p>从一次主动点火，看战局如何改变。</p></div>
+      <div class="video-grid">
+        <figure>
+          <video controls playsinline preload="none" poster="assets/chain.webp" src="media/scrapline-campaign.mp4" aria-label="五连爆与三星实机录像"></video>
+          <figcaption><div><strong>五连爆与三星</strong><small>主线「废铁大反击」</small></div><span>0:55</span></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" poster="assets/fragments.webp" src="media/scrapline-mechanics.mp4" aria-label="跨线碎片、磁力搬运和首领反制实机录像"></video>
+          <figcaption><div><strong>用残骸反制</strong><small>跨线碎片 · 磁力搬运 · 巨兽过载</small></div><span>0:25</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section" id="tactics">
+      <div class="section-heading"><h2>防线之外，还有反击</h2></div>
+      <div class="tactics">
+        <article><h3>残骸连爆</h3><p>炸弹不会自爆。把新残骸留在一起，用已安装的火焰炮台主动点火。</p></article>
+        <article><h3>跨线碎片</h3><p>金属能堵路。炸碎它，碎片会打到右上和右下相邻格，甚至命中爆区外的敌机。</p></article>
+        <article><h3>磁力搬运</h3><p>用机械臂挪动一枚残骸，让原本分开的炸弹连成一条反击路线。</p></article>
+        <article><h3>首领反制</h3><p>吞铁巨兽吞下炸弹后会短暂过载。看到机会，再用火焰引发内爆。</p></article>
+      </div>
+      <div class="chapter-grid">
+        <figure><img src="assets/chapter-1.webp" width="1280" height="720" loading="lazy" alt="维修工厂主线战斗"><figcaption>第一章 · 维修工厂</figcaption></figure>
+        <figure><img src="assets/chapter-2.webp" width="1280" height="720" loading="lazy" alt="危险品运输区主线战斗"><figcaption>第二章 · 危险品运输区</figcaption></figure>
+        <figure><img src="assets/chapter-3.webp" width="1280" height="720" loading="lazy" alt="失控机械工厂首领关画面"><figcaption>第三章 · 失控机械工厂</figcaption></figure>
+      </div>
+      <p class="chapter-note">每章四关。六项挑战分别练习连爆、爆区外碎片、磁力搬运、回收再投资、有限预算防守和首领过载。自由工坊可保存阵型并重播。</p>
+    </section>
+    <section class="wrap section bottom-grid" id="operations">
+      <div>
+        <h2>怎么操作</h2>
+        <dl class="controls">
+          <div><dt>安装</dt><dd>选择设备卡片，点击左侧空安装位。</dd></div>
+          <div><dt>点火</dt><dd>点击战场上已经安装的火焰炮台。</dd></div>
+          <div><dt>取消</dt><dd>鼠标右键。</dd></div>
+          <div><dt>暂停与全屏</dt><dd><kbd>Esc</kbd> 暂停，设置页可切换全屏。</dd></div>
+        </dl>
+        <a class="text-link" href="operations.md">下载完整操作说明 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div>
+        <h2>设计与迭代</h2>
+        <p>用 Codex 辅助代码实现、构建与回归。挑战的计时从玩家确认开始，点火时机根据敌机真实位置显示。Windows 与 Web 使用同一战斗系统，并用同样的操作序列比对结算。</p>
+        <a class="text-link" href="project.md">中文项目介绍与简历描述 <span aria-hidden="true">↗</span></a>
+        <p class="limits">发行候选已在本机 Windows 和 Chromium 验证。其他电脑、浏览器及手机待验证。高密度压力盘面仍可能出现长帧。</p>
+        <a class="text-link" href="licenses/index.html">美术、音频及字体许可 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>残骸防线 · SCRAPLINE</span><span>v0.9.0 RC</span></div></footer>
+</body>
+</html>

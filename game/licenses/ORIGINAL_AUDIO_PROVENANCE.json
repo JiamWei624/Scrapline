@@ -1,0 +1,44 @@
+[
+  {
+    "path": "assets/audio/p09/build.wav",
+    "duration": 0.13,
+    "rate": 22050,
+    "origin": "Original deterministic synthesis; project authored; no third party audio"
+  },
+  {
+    "path": "assets/audio/p09/hit.wav",
+    "duration": 0.07,
+    "rate": 22050,
+    "origin": "Original deterministic synthesis; project authored; no third party audio"
+  },
+  {
+    "path": "assets/audio/p09/flame.wav",
+    "duration": 0.32,
+    "rate": 22050,
+    "origin": "Original deterministic synthesis; project authored; no third party audio"
+  },
+  {
+    "path": "assets/audio/p09/explosion.wav",
+    "duration": 0.36,
+    "rate": 22050,
+    "origin": "Original deterministic synthesis; project authored; no third party audio"
+  },
+  {
+    "path": "assets/audio/p09/fracture.wav",
+    "duration": 0.22,
+    "rate": 22050,
+    "origin": "Original deterministic synthesis; project authored; no third party audio"
+  },
+  {
+    "path": "assets/audio/p09/victory.wav",
+    "duration": 0.64,
+    "rate": 22050,
+    "origin": "Original deterministic synthesis; project authored; no third party audio"
+  },
+  {
+    "path": "assets/audio/p09/defeat.wav",
+    "duration": 0.54,
+    "rate": 22050,
+    "origin": "Original deterministic synthesis; project authored; no third party audio"
+  }
+]

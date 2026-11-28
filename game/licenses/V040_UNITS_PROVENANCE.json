@@ -1,0 +1,36 @@
+{
+  "tool": "built-in image_gen",
+  "original_assets": true,
+  "assets": [
+    {
+      "name": "fortress",
+      "prompt": "Single ORIGINAL isolated defense unit for Scrapline, transparent background. High definition cute industrial scrap mechanical cartoon, matching existing blue-gray teal steel / amber hardware / strong painted bevel outlines. Slightly elevated side view. A squat heavily bolted FRONTLINE FORTRESS: broad recycled armor shield, braced mechanical feet, welded steel ribs, little amber visor, heavy rounded machinery, orange-black hazard strip; looks durable NOT a firing turret, no gun, no character. Facing right. Clean recognizable silhouette filling a square, generous 10 percent transparent margins. No letters, UI, photorealism, flat geometric placeholder, scenery. Light upper left; dark contact shadow under feet. Production game sprite.",
+      "path": "assets\\sprites\\v040\\fortress.png",
+      "sha256": "20cee39f84c20bff62b62ee418441649c2725c4f36769c78d5b1125ed38afbf1"
+    },
+    {
+      "name": "cooler",
+      "prompt": "Single ORIGINAL isolated cold spray defense turret for Scrapline, transparent background. High definition cute industrial scrap mechanical cartoon matching existing blue-gray teal metal, amber details, clean thick outlines and painted bevels; slightly elevated side view, facing RIGHT. Obvious short chunky forward spray nozzle, twin icy cyan coolant cylinders, little frost vapor at nozzle, heavy round mechanical base and feet, brass pressure gauge, mint luminous coils. Not flamethrower, not gun, no text. Full-square recognizable detailed machinery silhouette with 10 percent transparent margins and contact shadow. No UI or scenery or flat geometric placeholder.",
+      "path": "assets\\sprites\\v040\\cooler.png",
+      "sha256": "89ae799d21811fb331e38cb0e3d01fb266f7150ffbd727129fbad544c218ad4d"
+    },
+    {
+      "name": "courier",
+      "prompt": "Single ORIGINAL isolated fast enemy robot for Scrapline, transparent background. High definition cute industrial scrap mechanical cartoon with blue-gray steel, worn amber-orange accents, bold clean contour and painted bevels. Slightly elevated side view facing LEFT. Small one-eyed expressive robot leaning forward over a BIG SINGLE FLYWHEEL with rubber tire and speed fins, tiny delivery satchel / parcel rack and backward antenna; clearly a fast courier, no legs, no carried bomb. Cohesive mechanical construction not simple shapes. Full body, square silhouette, 10 percent margins, contact shadow, upper-left light. No motion streak outside bounds, no UI/text/scenery.",
+      "path": "assets\\sprites\\v040\\courier.png",
+      "sha256": "910cdcbcb0c2e6e1165fab9cfb02d593e79f86ad59b10fe74afef7d40eb51753"
+    },
+    {
+      "name": "repairer",
+      "prompt": "Single ORIGINAL isolated repair engineer enemy robot for Scrapline, transparent background. High definition cute industrial scrap mechanical cartoon, blue-gray steel, mint/green repair indicator, orange tool details, painted bevels and clear strong contour, light upper left. Slightly elevated side view FACING LEFT. Stocky friendly-looking mechanical repair robot with two articulated legs, large wrench and visible welding tool arm aimed forward-left, rounded green tool backpack and little lens visor. Obvious repair utility silhouette distinct from armored soldier, bomb carrier and wheeled courier. Full body with clean margins and contact shadow. Detailed coherent original machinery, not a geometry placeholder. No text, UI, background.",
+      "path": "assets\\sprites\\v040\\repairer.png",
+      "sha256": "eb280d1438d955e1d1e496769ae021ffe30288f501877a04bd17cbfadeb34c95"
+    },
+    {
+      "name": "transport_environment",
+      "prompt": "Original 16:9 high definition 2D industrial mechanical cartoon GAME ENVIRONMENT for Scrapline chapter hazardous freight transport zone. Match blue-gray teal painted steel and amber warm industrial illumination; clean visible outlines and textured bevels, slightly elevated SIDE VIEW. In 1280x720 design, reserve x208..1072 y124..604 as QUIET evenly lit flat steel cargo loading deck with subtle five horizontal lane seams, no objects or tracks crossing playable deck. Rich environmental framing: cargo hoist beams and overhead freight gantry at top, stacked strapped dangerous-goods cylinders and rail switch machinery outside left/right gutters, shuttered freight entrance on right, small sidings/transport rails along bottom outside play area, clear amber hazard lamps and blank orange diamond safety placards, night blue distant warehouse depth. Small safe mint indicators. No turret, robot, wreck, explosion, text, HUD, numbers or logos. Not a screenshot or reference crop; original reusable separated background asset. Central play area has low detail and high subject readability; four edges feature substantial coherent factory machinery, not repetitive tiny noise. 16:9 landscape.",
+      "path": "assets\\environments\\v040\\transport.png",
+      "sha256": "27a54992614ce6c38a75153d65aa30e2b274aeb7278998aaa3ffda60c3cd3404"
+    }
+  ]
+}
